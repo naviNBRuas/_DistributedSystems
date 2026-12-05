@@ -177,7 +177,7 @@ def write_data(user, key, value):
 
 If you discover a security vulnerability, please **DO NOT** open a public issue. Instead:
 
-1. **Email**: founder@nbr.company (replace with your security contact)
+1. **Email**: contact@navinbruas.com (replace with your security contact)
 2. **Subject**: `[SECURITY] DistributedSystems - <brief description>`
 3. **Include**:
    - Description of the vulnerability
@@ -262,7 +262,7 @@ Before deploying to production:
 
 ## Contact
 
-- **Security Email**: founder@nbr.company
+- **Security Email**: contact@navinbruas.com
 - **General Questions**: See CONTRIBUTING.md
 - **Bug Reports**: GitHub Issues (for non-security bugs)
 
